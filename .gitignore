@@ -1,0 +1,15 @@
+# Arquivos do Sistema Operacional 
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Pasta de configurações do VS Code
+.vscode/
+
+# Arquivos temporários e logs
+*.log
+*.tmp
+
+# Arquivos de backup do PostgreSQL
+*.bak
+*.sql.bak
